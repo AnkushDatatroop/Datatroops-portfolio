@@ -48,7 +48,7 @@
   function label(cat) { return (window.CATEGORIES.find(([k]) => k === cat) || [, ""])[1]; }
 
   // Layout: a featured row, then one section per genre. Filters show a single genre.
-  const GENRE_ORDER = ["booth", "xr", "multi", "games"];
+  const GENRE_ORDER = ["xr", "multi", "games"];
   function section(title, list, featured) {
     const g = el("div", { class: "grid" + (featured ? " featured" : "") });
     list.forEach((p) => g.appendChild(card(p, featured)));
