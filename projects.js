@@ -17,7 +17,7 @@ window.PROJECTS = [
   "featured": false,
   "link": null,
   "icon": "VR",
-  "poster": "assets/cognihab-cover.svg"
+  "poster": "https://ankushdatatroop.github.io/Datatroops-portfolio/assets/cognihab-cover.svg"
  },
  {
   "slug": "carespace",
@@ -610,4 +610,4 @@ window.PROJECTS = [
   }
  }
 ];
-window.CATEGORIES = [["all", "All work"], ["xr", "XR & Simulation"], ["multi", "Multiplayer"], ["booth", "Booth & Events"], ["games", "Mobile & PC Games"]];
+window.CATEGORIES = [["all", "All work"], ["xr", "XR & Simulation"], ["multi", "Multiplayer"], ["games", "Mobile & PC Games"]];
