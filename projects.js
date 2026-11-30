@@ -14,9 +14,10 @@ window.PROJECTS = [
    "Working prototypes developed from concept to execution",
    "Front-end engineering and team mentoring"
   ],
-  "featured": true,
+  "featured": false,
   "link": null,
-  "icon": "VR"
+  "icon": "VR",
+  "poster": "assets/cognihab-cover.svg"
  },
  {
   "slug": "carespace",
@@ -62,62 +63,6 @@ window.PROJECTS = [
   }
  },
  {
-  "slug": "perfect_hit",
-  "title": "Perfect Hit",
-  "kicker": "Trade-Show Booth Game · Unity",
-  "cat": "booth",
-  "company": "Fierce Guppy Game Labs",
-  "year": "2025",
-  "summary": "Booth game on the FG Booth Control platform with timed rounds, lead capture form and a live leaderboard.",
-  "features": [
-   "Every player registers before they play",
-   "Get-ready countdown explains the controls",
-   "Fire the cannon at glowing letters in order",
-   "Word bonus, plus Perfect for zero misses",
-   "Each level adds longer words and decoys",
-   "Streak multiplier rewards every hit in a row",
-   "60-second rounds end on Time's Up",
-   "Final score card, then the live leaderboard"
-  ],
-  "vertical": false,
-  "big": true,
-  "featured": true,
-  "link": null,
-  "loop": "https://ankusharoraportfolio.github.io/assets/work/perfect_hit/loop.mp4",
-  "poster": "https://ankusharoraportfolio.github.io/assets/work/perfect_hit/poster.jpg",
-  "full": {
-   "type": "file",
-   "src": "https://ankusharoraportfolio.github.io/assets/work/perfect_hit/full.mp4"
-  }
- },
- {
-  "slug": "pixel_game",
-  "title": "Pixel Adventure",
-  "kicker": "Pixel-Art Arcade · Mobile · Unity",
-  "cat": "games",
-  "company": "",
-  "year": "",
-  "summary": "Handheld-style pixel-art arcade game with themed levels: snowboarding, underwater and an ice-cavern yeti finale.",
-  "features": [
-   "Snowboard down snowy slopes",
-   "Swim past jellyfish and narwhals",
-   "Speed boosts and coin trails",
-   "Power-ups in an icy cavern",
-   "Ice yeti finale, level complete",
-   "End-of-run results screen"
-  ],
-  "vertical": true,
-  "big": true,
-  "featured": true,
-  "link": null,
-  "loop": "https://ankusharoraportfolio.github.io/assets/work/pixel_game/loop.mp4",
-  "poster": "https://ankusharoraportfolio.github.io/assets/work/pixel_game/poster.jpg",
-  "full": {
-   "type": "file",
-   "src": "https://ankusharoraportfolio.github.io/assets/work/pixel_game/full.mp4"
-  }
- },
- {
   "slug": "aviation_maintenance_sim",
   "title": "Aviation Maintenance Sim",
   "kicker": "VR Training · Aviation · Unity",
@@ -143,31 +88,6 @@ window.PROJECTS = [
   "full": {
    "type": "file",
    "src": "https://ankusharoraportfolio.github.io/assets/work/aviation_maintenance_sim/full.mp4"
-  }
- },
- {
-  "slug": "number_rangers",
-  "title": "Number Rangers",
-  "kicker": "Mobile Math Game · Online PvP · Unity",
-  "cat": "multi",
-  "company": "Fierce Guppy Game Labs",
-  "year": "2025",
-  "summary": "Mobile math game with online PvP, ELO ratings, player vs AI and timed rounds.",
-  "features": [
-   "Swipe-through how-to-play guide",
-   "Profile with ELO and win records",
-   "Player vs AI or player vs player",
-   "Timed rounds with a countdown"
-  ],
-  "vertical": true,
-  "big": false,
-  "featured": false,
-  "link": null,
-  "loop": "https://ankusharoraportfolio.github.io/assets/work/number_rangers/loop.mp4",
-  "poster": "https://ankusharoraportfolio.github.io/assets/work/number_rangers/poster.jpg",
-  "full": {
-   "type": "file",
-   "src": "https://ankusharoraportfolio.github.io/assets/work/number_rangers/full.mp4"
   }
  },
  {
