@@ -341,3 +341,17 @@ section, .footer, main { position: relative; z-index: 1; }
 ::selection{background:rgba(57,198,216,.28);color:var(--text)}
 .btn:hover{filter:brightness(1.08)}
 .card,.project-card,.skill-card{border-color:rgba(115,151,190,.2)}
+
+/* Datatroops company-first layout */
+.hero-specialties{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(180,205,225,.22);color:#d8e5f2;font-size:.92rem;letter-spacing:.035em}
+.hero-specialties i{display:block;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.company-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.9fr);gap:clamp(34px,6vw,88px);align-items:center}
+.company-intro{max-width:760px}
+.company-intro h2{max-width:780px}
+.company-intro>p:not(.eyebrow){max-width:720px}
+.company-pillars{display:grid;gap:14px}
+.company-pillars article{padding:22px 24px;border:1px solid rgba(130,165,190,.22);border-radius:16px;background:linear-gradient(135deg,rgba(18,34,53,.9),rgba(13,25,40,.8))}
+.company-pillars article>span{font-size:.76rem;letter-spacing:.12em;color:var(--accent);font-weight:700}
+.company-pillars h3{margin:9px 0 7px;font-size:1.12rem;color:var(--text)}
+.company-pillars p{margin:0;color:var(--muted);line-height:1.65}
+@media(max-width:800px){.company-overview{grid-template-columns:1fr}.company-pillars{grid-template-columns:1fr}.hero-specialties{gap:9px;font-size:.82rem}}
