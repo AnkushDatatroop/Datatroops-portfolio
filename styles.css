@@ -390,3 +390,37 @@ body{background:var(--bg);color:var(--text)}
 .filters button{background:#fff;border-color:#dce3ef;color:#5a6880}.filters button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .company-pillars article>span{color:var(--accent)}
 @media(max-width:620px){.hero-shade{background:linear-gradient(0deg,rgba(7,14,29,.97) 28%,rgba(7,14,29,.55) 100%)}}
+
+/* DATATROOPS — premium midnight studio theme */
+:root{
+ --bg:#070b14;--surface:#0e1625;--surface-2:#121f32;--line:#23334b;
+ --text:#edf3ff;--muted:#9aabc3;--accent:#35c7d5;--accent-2:#8b7cff;
+ --radius:20px;color-scheme:dark
+}
+html,body{background:#070b14!important;color:#edf3ff!important}
+body{background-image:radial-gradient(ellipse at 12% 8%,rgba(26,108,132,.19),transparent 36%),radial-gradient(ellipse at 88% 24%,rgba(88,65,158,.16),transparent 34%)!important}
+.nav{background:rgba(7,12,22,.92)!important;border-bottom:1px solid rgba(100,150,190,.17)!important;box-shadow:0 8px 32px rgba(0,0,0,.22)!important;backdrop-filter:blur(18px)}
+.brand,.nav nav a{color:#edf3ff!important}.nav nav a:hover{color:#35c7d5!important}
+.hero{background:#080f1d!important}.hero-shade{background:linear-gradient(90deg,rgba(4,9,18,.96),rgba(5,13,25,.76) 54%,rgba(5,13,25,.25)),linear-gradient(0deg,#080f1d,transparent 48%)!important}
+.hero h1,.hero .tagline{color:#f5f8ff!important}.hero .lead{color:#bac9dc!important}.hero .eyebrow{color:#69dce5!important}
+.section,.section.alt{background:transparent!important;border-color:rgba(125,158,195,.16)!important}
+.section-head h2,.genre-title,.section h2,.section h3{color:#f0f5ff!important}
+.lead,.section p{color:#b5c3d7}
+.card{background:linear-gradient(155deg,#111d30,#0c1422)!important;border:1px solid #263a55!important;box-shadow:0 14px 36px rgba(0,0,0,.28)!important;color:#f0f5ff!important}
+.card:hover,.card:focus-visible{border-color:#35c7d5!important;box-shadow:0 20px 48px rgba(0,0,0,.4),0 0 0 1px rgba(53,199,213,.18)!important}
+.card-body h3{color:#f2f6ff!important}.card-body p{color:#b6c5d9!important}.card-body .meta{color:#8397b4!important}
+.badge{background:rgba(5,12,23,.88)!important;color:#eaf5ff!important;border:1px solid rgba(120,164,198,.32)!important}
+.filters button{background:#0e192a!important;color:#b9c8dc!important;border:1px solid #263a55!important}
+.filters button[aria-selected="true"]{background:linear-gradient(110deg,#167f91,#4d63bc)!important;color:#fff!important;border-color:#35c7d5!important}
+.btn{background:linear-gradient(110deg,#18aebe,#526de0)!important;border:0!important;color:white!important;box-shadow:0 8px 26px rgba(37,158,184,.2)!important}
+.btn-ghost{background:#111d30!important;color:#eaf1ff!important;border:1px solid #344967!important;box-shadow:none!important}
+.skill-card,.company-pillars article,.pipeline li,.diagram{background:linear-gradient(150deg,#111d30,#0c1422)!important;border:1px solid #263a55!important;color:#edf3ff!important}
+.skill-card h4,.company-pillars article h3{color:#edf3ff!important}.company-pillars article p,.ticks li{color:#aebed3!important}
+.chips span{background:#15243a!important;border-color:#2b405e!important;color:#c2d1e6!important}
+.chips span.hot{background:#163c4a!important;border-color:#287f91!important;color:#9debf0!important}
+.contact{background:radial-gradient(850px 420px at 8% 0%,rgba(39,176,194,.13),transparent 72%),#0a1220!important}
+.footer{background:#070b14!important;color:#8092ac!important;border-color:#23334b!important}
+.modal{background:#0c1626!important;color:#edf3ff!important;border:1px solid #2a405e!important}.modal .muted{color:#9aabc3!important}
+.company-pillars article>span,.eyebrow,.tag{color:#55d4df!important}
+::selection{background:rgba(53,199,213,.3);color:#fff}
+@media(max-width:620px){.hero-shade{background:linear-gradient(0deg,rgba(4,9,18,.98) 28%,rgba(4,9,18,.64) 100%)!important}}
