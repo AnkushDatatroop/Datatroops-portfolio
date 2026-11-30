@@ -1,5 +1,67 @@
 window.PROJECTS = [
  {
+  "slug": "cognihab",
+  "title": "CogniHab VR Rehab",
+  "kicker": "VR Rehabilitation · Body Tracking · Unity",
+  "cat": "xr",
+  "company": "Client: CogniHab",
+  "year": "2025 – present",
+  "summary": "VR rehabilitation product with real-time body-movement capture, streaming and video delivery. Datatroops contributed front-end VR development, working prototypes and engineering leadership.",
+  "features": [
+   "Real-time scanning of user body movement",
+   "Local and remote connection streaming",
+   "On-demand video data fetching",
+   "Working prototypes developed from concept to execution",
+   "Front-end engineering and team mentoring"
+  ],
+  "featured": true,
+  "link": null,
+  "icon": "VR"
+ },
+ {
+  "slug": "carespace",
+  "title": "Carespace Motion Tracking",
+  "kicker": "Pose Tracking · Healthcare · Unreal Engine",
+  "cat": "xr",
+  "company": "Client: Carespace",
+  "year": "2024 – 2025",
+  "summary": "Healthcare motion-tracking application that maps a user's movements onto a 3D humanoid rig in real time. The work included taking over an existing implementation, integrating pose tracking and delivering the WebSocket communication layer.",
+  "features": [
+   "MediaPipe integration for pose tracking",
+   "Real-time movement replication on a 3D humanoid rig",
+   "WebSocket communication layer",
+   "Production support and resolution of 400+ technical tickets"
+  ],
+  "featured": false,
+  "link": null,
+  "icon": "UE"
+ },
+ {
+  "slug": "battle_arena",
+  "title": "Rebel Fort: Battle Arena",
+  "kicker": "Third-Person Battle Arena · AI Opponents · Unity",
+  "cat": "multi",
+  "company": "Client: Vulcan Forged",
+  "year": "2023 – 2024",
+  "summary": "Third-person battle arena experience featuring AI-controlled opponents, tactical cover combat and weapon switching. Players fight through a fortified arena and defeat every enemy to complete the round.",
+  "features": [
+   "AI behaviour trees drive enemy fighters",
+   "Over-the-shoulder aiming from cover",
+   "Weapon switching during combat",
+   "Explosive set pieces and damage feedback",
+   "Round objective built around defeating all enemies"
+  ],
+  "featured": false,
+  "link": null,
+  "icon": "3D",
+  "loop": "https://princeladdi.github.io/assets/work/battle_arena/loop.mp4",
+  "poster": "https://princeladdi.github.io/assets/work/battle_arena/poster.jpg",
+  "full": {
+   "type": "file",
+   "src": "https://princeladdi.github.io/assets/work/battle_arena/full.mp4"
+  }
+ },
+ {
   "slug": "perfect_hit",
   "title": "Perfect Hit",
   "kicker": "Trade-Show Booth Game · Unity",
